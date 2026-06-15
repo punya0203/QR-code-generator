@@ -1,4 +1,4 @@
---- QR Code Generator foe Applications
+--- QR Code Generator for user need Applications
 
 --- Description
 
